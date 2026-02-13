@@ -1,0 +1,2 @@
+redis==5.0.1
+redis[hiredis]==5.0.1
